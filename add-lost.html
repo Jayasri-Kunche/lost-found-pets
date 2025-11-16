@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Lost Pet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="form-title">Add Lost Pet</h2>
+
+<form id="lostForm" class="form">
+
+    <label>Pet Name *</label>
+    <input type="text" id="petName" required>
+
+    <label>Pet Type *</label>
+    <select id="petType" required>
+        <option value="">-- Select --</option>
+        <option>Dog</option>
+        <option>Cat</option>
+    </select>
+
+    <label>Breed *</label>
+    <select id="breed" required></select>
+
+    <label>Color *</label>
+    <select id="color" required>
+        <option>Black</option>
+        <option>White</option>
+        <option>Brown</option>
+        <option>Gray</option>
+        <option>Orange</option>
+        <option>Other</option>
+    </select>
+
+    <input type="text" id="customColor" class="hidden" placeholder="Enter custom color">
+
+    <label>Size *</label>
+    <select id="size" required>
+        <option>Small</option>
+        <option>Medium</option>
+        <option>Large</option>
+        <option>Other</option>
+    </select>
+
+    <input type="text" id="customSize" class="hidden" placeholder="Enter custom size">
+
+    <label>Contact Number *</label>
+    <input type="text" id="contact" maxlength="10" required>
+
+    <label>Date Lost *</label>
+    <input type="date" id="dateLost" required>
+
+    <label>Lost Location *</label>
+    <input type="text" id="location" required>
+
+    <label>Description *</label>
+    <textarea id="description" required></textarea>
+
+    <label>Upload Pet Image *</label>
+    <input type="file" id="image" required>
+
+    <button class="btn">Submit</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>

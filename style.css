@@ -1,0 +1,192 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f7f7f7;
+}
+
+/* Header */
+.header {
+    background: #333;
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+header .li-items  nav ul{
+    list-style: none;
+    display: flex;
+    gap:30px;
+
+}
+
+header .li-items  nav ul a{
+    text-decoration: none;
+    color: white;
+    font-size:16px;
+}
+header .li-items  nav ul a:hover{
+    background-color: aqua;
+    padding: 15px 15px;
+    border-radius:4px;
+}
+
+.logo { font-weight: bold; }
+
+/* Hero */
+.hero {
+    position: relative;
+}
+.hero-img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+.hero-text {
+    position: absolute;
+    top: 30%;
+    left: 5%;
+    color: white;
+}
+.btn {
+    background: orange;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    margin: 5px;
+}
+
+/* Sections */
+.section {
+    padding: 30px;
+}
+.pets-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.pet-card {
+    background: white;
+    width: 260px;
+    border-radius: 8px;
+    padding: 10px;
+}
+.pet-card img {
+    width: 100%;
+    height: 180px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Testimonials */
+.test-grid {
+    display: flex;
+    gap: 20px;
+}
+.test-card {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+.test-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+/* About */
+.about-box {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.about-box img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* Form */
+.form {
+    width: 90%;
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+.form input, .form select, .form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+}
+.hidden { display: none; }
+
+/* Footer */
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* ============== FOOTER STYLES =============== */
+
+.footer {
+  background: #222;
+  padding: 40px 20px;
+  color: #fff;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+/* Footer Links */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.footer-links li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #00bcd4;
+}
+
+/* Social Icons */
+.social-icons a {
+  color: #fff;
+  margin: 0 8px;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00bcd4;
+}
+
+/* Copyright */
+.footer p {
+  margin-top: 20px;
+  font-size: 15px;
+  opacity: 0.8;
+}

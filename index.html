@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found Pets</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <h2 class="logo">🐾 Lost & Found Pets</h2>
+    <div class = "li-items">
+    <nav>
+        <ul>
+           <li><a href="index.html">Home</a></li>
+            <li><a href="#lostPets">Lost Pets</a></li>
+            <li><a href="#foundPets">Found Pets</a></li> 
+            <li><a href="add-lost.html">Add Lost Pet</a></li>
+            <li><a href="add-found.html">Add Found Pet</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <img src="/Images/adorable-portrait-pet-surrounded-by-flowers.jpg" class="hero-img">
+    <div class="hero-text">
+        <h1>Find Your Furry Friend</h1>
+        <p>Help Reunite Lost Pets With Their Owners</p>
+        <a href="add-lost.html" class="btn">Report Lost Pet</a>
+        <a href="add-found.html" class="btn">Report Found Pet</a>
+    </div>
+</section>
+
+<!-- LOST PETS SECTION -->
+<section id="lostPets" class="section">
+    <h2>Recently Reported Lost Pets</h2>
+    <div class="pets-container" id="lostPetsList"></div>
+</section>
+
+<!-- FOUND PETS SECTION -->
+<section id="foundPets" class="section">
+    <h2>Recently Found Pets</h2>
+    <div class="pets-container" id="foundPetsList"></div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section class="section testimonials">
+    <h2>What People Say</h2>
+
+    <div class="test-grid">
+        <div class="test-card">
+            <img src="/Images/cat1.jpg">
+            <p>"Thanks to this website, I found my lost dog within 3 days!"</p>
+            <h4>- Taruni</h4>
+        </div>
+
+        <div class="test-card">
+            <img src="/Images/cat2.jpg">
+            <p>"Great platform! Very useful for missing pets."</p>
+            <h4>- Jayasri</h4>
+        </div>
+
+        <div class="test-card">
+            <img src="/Images/cat3.jpg">
+            <p>"I reported a found cat and the owner contacted quickly."</p>
+            <h4>- Rishi</h4>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT US SECTION -->
+<section id="about" class="section about">
+    <h2>About Us</h2>
+    <div class="about-box">
+        <img src="/Images/cat4.avif">
+        <p>
+            Our mission is to reunite lost pets with their families by providing a platform 
+            where people can report missing or found animals easily.
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<!-- ================= FOOTER START ================= -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Footer Links -->
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms & Conditions</a></li>
+    </ul>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="copyright">
+      © 2025 Pet Finder | All Rights Reserved
+    </p>
+
+  </div>
+</footer>
+<!-- ================= FOOTER END ================= -->
+
+
+<script src="pets.js"></script>
+</body>
+</html>

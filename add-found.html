@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Found Pet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="form-title">Add Found Pet</h2>
+
+<form id="foundForm" class="form">
+
+    <label>Pet Type *</label>
+    <select id="fPetType" required>
+        <option value="">-- Select --</option>
+        <option>Dog</option>
+        <option>Cat</option>
+    </select>
+
+    <label>Breed *</label>
+    <input type="text" id="fBreed" required>
+
+    <label>Color *</label>
+    <input type="text" id="fColor" required>
+
+    <label>Found Location *</label>
+    <input type="text" id="fLocation" required>
+
+    <label>Date Found *</label>
+    <input type="date" id="fDate" required>
+
+    <label>Description *</label>
+    <textarea id="fDesc" required></textarea>
+
+    <label>Upload Pet Image *</label>
+    <input type="file" id="fImage" required>
+
+    <button class="btn">Submit</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
